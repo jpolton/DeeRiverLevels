@@ -1,22 +1,11 @@
-2026-12-03 09:07:07,659 INFO chester: gap_seconds 88627s
-2026-12-03 09:07:08,968 INFO chester: 97 new readings (window=2d)
-2026-12-03 09:07:08,968 INFO liverpool: gap_seconds 89527s
-2026-12-03 09:07:39,461 INFO liverpool: 0 new readings (window=2d)
-2026-12-03 09:07:39,461 INFO ironbridge: gap_seconds 279427s
-2026-12-03 09:07:40,322 INFO ironbridge: 0 new readings (window=4d)
-2026-12-03 09:07:40,323 INFO farndon: gap_seconds 279427s
-2026-12-03 09:07:40,839 INFO farndon: 0 new readings (window=4d)
-2026-12-03 09:07:40,839 INFO queens_park: gap_seconds 97627s
-2026-12-03 09:07:41,695 INFO queens_park: 24 new readings (window=2d)
-2026-12-03 09:07:41,698 INFO Pruned 385 old rows (> 7 days)
-2026-12-03 13:16:43,814 INFO chester: gap_seconds 16303s
-2026-12-03 13:16:46,296 INFO chester: 16 new readings (window=1d)
-2026-12-03 13:16:46,296 INFO liverpool: gap_seconds 104503s
-2026-12-03 13:16:58,275 INFO liverpool: 113 new readings (window=2d)
-2026-12-03 13:16:58,275 INFO ironbridge: gap_seconds 294403s
-2026-12-03 13:16:58,707 INFO ironbridge: 0 new readings (window=4d)
-2026-12-03 13:16:58,707 INFO farndon: gap_seconds 294403s
-2026-12-03 13:16:59,116 INFO farndon: 0 new readings (window=4d)
-2026-12-03 13:16:59,116 INFO queens_park: gap_seconds 26203s
-2026-12-03 13:17:00,298 INFO queens_park: 0 new readings (window=1d)
-2026-12-03 13:17:00,300 INFO Pruned 72 old rows (> 7 days)
+2026-12-04 06:58:44,092 INFO chester: gap_seconds 65624s
+2026-12-04 06:58:50,574 INFO chester: 71 new readings (window=1d)
+2026-12-04 06:58:50,574 INFO liverpool: gap_seconds 66524s
+2026-12-04 06:58:53,227 INFO liverpool: 71 new readings (window=1d)
+2026-12-04 06:58:53,227 INFO ironbridge: gap_seconds 358124s
+2026-12-04 06:58:53,802 INFO ironbridge: 0 new readings (window=5d)
+2026-12-04 06:58:53,804 INFO farndon: gap_seconds 358124s
+2026-12-04 06:58:54,363 INFO farndon: 0 new readings (window=5d)
+2026-12-04 06:58:54,365 INFO queens_park: gap_seconds 89924s
+2026-12-04 06:58:57,524 INFO queens_park: 24 new readings (window=2d)
+2026-12-04 06:58:57,526 INFO Pruned 265 old rows (> 7 days)
