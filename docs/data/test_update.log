@@ -1,22 +1,11 @@
-2026-12-15 03:43:44,107 INFO chester: gap_seconds 92624s
-2026-12-15 03:43:51,580 INFO chester: 101 new readings (window=2d)
-2026-12-15 03:43:51,580 INFO liverpool: gap_seconds 93524s
-2026-12-15 03:43:52,667 INFO liverpool: 101 new readings (window=2d)
-2026-12-15 03:43:52,667 INFO ironbridge: No data in DB, fetching 7 days
-2026-12-15 03:43:53,209 INFO ironbridge: 0 new readings (window=7d)
-2026-12-15 03:43:53,211 INFO farndon: No data in DB, fetching 7 days
-2026-12-15 03:43:53,614 INFO farndon: 0 new readings (window=7d)
-2026-12-15 03:43:53,614 INFO queens_park: gap_seconds 164624s
-2026-12-15 03:43:57,674 INFO queens_park: 24 new readings (window=2d)
-2026-12-15 03:43:57,676 INFO Pruned 227 old rows (> 7 days)
-2026-12-15 08:31:50,084 INFO chester: gap_seconds 19010s
-2026-12-15 08:31:52,508 INFO chester: 19 new readings (window=1d)
-2026-12-15 08:31:52,508 INFO liverpool: gap_seconds 19910s
-2026-12-15 08:31:56,612 INFO liverpool: 19 new readings (window=1d)
-2026-12-15 08:31:56,612 INFO ironbridge: No data in DB, fetching 7 days
-2026-12-15 08:31:57,128 INFO ironbridge: 0 new readings (window=7d)
-2026-12-15 08:31:57,128 INFO farndon: No data in DB, fetching 7 days
-2026-12-15 08:31:57,620 INFO farndon: 0 new readings (window=7d)
-2026-12-15 08:31:57,622 INFO queens_park: gap_seconds 95510s
-2026-12-15 08:32:28,071 INFO queens_park: 0 new readings (window=2d)
-2026-12-15 08:32:28,073 INFO Pruned 45 old rows (> 7 days)
+2026-12-16 02:58:50,559 INFO chester: gap_seconds 68330s
+2026-12-16 02:58:52,149 INFO chester: 74 new readings (window=1d)
+2026-12-16 02:58:52,149 INFO liverpool: gap_seconds 69230s
+2026-12-16 02:58:54,957 INFO liverpool: 74 new readings (window=1d)
+2026-12-16 02:58:54,957 INFO ironbridge: No data in DB, fetching 7 days
+2026-12-16 02:58:55,704 INFO ironbridge: 0 new readings (window=7d)
+2026-12-16 02:58:55,704 INFO farndon: No data in DB, fetching 7 days
+2026-12-16 02:58:56,110 INFO farndon: 0 new readings (window=7d)
+2026-12-16 02:58:56,110 INFO queens_park: gap_seconds 161930s
+2026-12-16 02:59:15,853 INFO queens_park: 24 new readings (window=2d)
+2026-12-16 02:59:15,855 INFO Pruned 164 old rows (> 7 days)
