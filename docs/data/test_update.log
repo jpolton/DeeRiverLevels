@@ -20,3 +20,14 @@
 2026-12-19 15:50:56,217 INFO queens_park: gap_seconds 35438s
 2026-12-19 15:51:05,772 INFO queens_park: 0 new readings (window=1d)
 2026-12-19 15:51:05,776 INFO Pruned 22 old rows (> 7 days)
+2026-12-19 19:08:17,856 INFO chester: gap_seconds 13097s
+2026-12-19 19:08:37,923 INFO chester: 13 new readings (window=1d)
+2026-12-19 19:08:37,923 INFO liverpool: gap_seconds 13997s
+2026-12-19 19:08:45,543 INFO liverpool: 13 new readings (window=1d)
+2026-12-19 19:08:45,543 INFO ironbridge: No data in DB, fetching 7 days
+2026-12-19 19:08:46,530 INFO ironbridge: 0 new readings (window=7d)
+2026-12-19 19:08:46,530 INFO farndon: No data in DB, fetching 7 days
+2026-12-19 19:08:47,195 INFO farndon: 0 new readings (window=7d)
+2026-12-19 19:08:47,195 INFO queens_park: gap_seconds 47297s
+2026-12-19 19:08:50,447 INFO queens_park: 0 new readings (window=1d)
+2026-12-19 19:08:50,449 INFO Pruned 30 old rows (> 7 days)
